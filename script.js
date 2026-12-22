@@ -186,7 +186,7 @@ function renderExpenses() {
   });
 }
 
-// Re-render table live when typing in search or changing category filter
+// Re-render table live when typing in search or changing category filters
 searchInput.addEventListener("input", renderExpenses);
 filterCategory.addEventListener("change", renderExpenses);
 
